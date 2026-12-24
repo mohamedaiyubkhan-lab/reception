@@ -1,0 +1,73 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.main-area {
+  margin-left: 250px;
+  min-height: 100vh;
+}
+
+.page-content {
+  padding: 28px 30px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 190px;
+  }
+
+  .main-area {
+    margin-left: 190px;
+  }
+
+  .top-header {
+    padding: 15px;
+    height: auto;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .header-right {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 65px;
+    padding: 15px 7px;
+  }
+
+  .sidebar-logo h2,
+  .sidebar-logo span,
+  .menu-heading,
+  .sidebar-link span,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .sidebar-logo {
+    padding: 0 5px 25px;
+  }
+
+  .sidebar-link {
+    justify-content: center;
+    padding: 13px 5px;
+  }
+
+  .main-area {
+    margin-left: 65px;
+  }
+
+  .page-content {
+    padding: 18px 12px;
+  }
+
+  .header-search input {
+    width: 100px;
+  }
+
+  .profile {
+    display: none;
+  }
+}
